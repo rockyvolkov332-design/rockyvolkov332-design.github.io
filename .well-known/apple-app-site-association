@@ -1,0 +1,31 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "245BMKS579.com.emberlane.game"
+        ],
+        "components": [
+          {
+            "/": "/apps/emberlane/go/*"
+          },
+          {
+            "/": "/apps/emberlane/go"
+          },
+          {
+            "/": "/apps/emberlane/",
+            "?": {
+              "join": "?*"
+            }
+          },
+          {
+            "/": "/apps/emberlane/",
+            "?": {
+              "c": "?*"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
